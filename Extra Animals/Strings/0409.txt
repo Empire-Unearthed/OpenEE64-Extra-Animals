@@ -1,0 +1,26 @@
+; names of the new animals: new strings of the mod
+extra_animal_aurochs = Aurochs
+extra_animal_baboon = Baboon
+extra_animal_bear = Bear
+extra_animal_boar = Boar
+extra_animal_caribou = Caribou
+extra_animal_cow = Cow
+extra_animal_crane = Crane
+extra_animal_crocodile = Crocodile
+extra_animal_duck = Duck
+extra_animal_elk = Elk
+extra_animal_gazelle = Gazelle
+extra_animal_hyena = Hyena
+extra_animal_lion = Lion
+extra_animal_lizard = Lizard
+extra_animal_monkey = Monkey
+extra_animal_orca = Orca
+extra_animal_panda = Panda
+extra_animal_pig = Pig
+extra_animal_polarbear = Polar Bear
+extra_animal_rhino = Rhino
+extra_animal_vulture = Vulture
+extra_animal_waterbuffalo = Water Buffalo
+extra_animal_whale = Whale
+extra_animal_yak = Yak
+extra_animal_zebra = Zebra
